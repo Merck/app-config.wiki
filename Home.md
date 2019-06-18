@@ -1,1 +1,1 @@
-Welcome to the app-config wiki! BY: MOHAMMED ISRAIL
+Welcome to the app-config wiki! 
